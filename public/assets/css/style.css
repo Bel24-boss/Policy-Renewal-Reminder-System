@@ -1,0 +1,202 @@
+:root {
+    --primary-navy: #0F172A;
+    --primary-blue: #1D4ED8;
+    --bg-light: #F8FAFC;
+    --white: #FFFFFF;
+    --success-green: #10B981;
+    --warning-amber: #F59E0B;
+    --danger-red: #EF4444;
+    --text-muted: #64748B;
+    --border-color: #E2E8F0;
+    --sidebar-width: 260px;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--bg-light);
+    color: var(--primary-navy);
+}
+
+/* Authentication Page */
+.auth-wrapper {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, var(--primary-navy) 0%, #1e293b 100%);
+}
+
+.auth-card {
+    background: var(--white);
+    padding: 2.5rem;
+    border-radius: 1rem;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+    width: 100%;
+    max-width: 400px;
+}
+
+.auth-logo {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--primary-blue);
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.btn-primary {
+    background-color: var(--primary-blue);
+    border-color: var(--primary-blue);
+    padding: 0.75rem;
+    font-weight: 600;
+}
+
+.btn-primary:hover {
+    background-color: #1e40af;
+    border-color: #1e40af;
+}
+
+/* Sidebar & Dashboard Layout */
+.wrapper {
+    display: flex;
+    width: 100%;
+}
+
+#sidebar {
+    width: var(--sidebar-width);
+    background-color: var(--primary-navy);
+    min-height: 100vh;
+    color: var(--white);
+    transition: all 0.3s;
+    position: fixed;
+    z-index: 1000;
+}
+
+#content {
+    width: calc(100% - var(--sidebar-width));
+    margin-left: var(--sidebar-width);
+    transition: all 0.3s;
+    padding: 2rem;
+}
+
+.sidebar-header {
+    padding: 1.5rem;
+    background-color: rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.sidebar-menu {
+    list-style: none;
+    padding: 1rem 0;
+}
+
+.sidebar-link {
+    color: #94a3b8;
+    text-decoration: none;
+    padding: 0.75rem 1.5rem;
+    display: flex;
+    align-items: center;
+    transition: all 0.2s;
+}
+
+.sidebar-link:hover, .sidebar-link.active {
+    color: var(--white);
+    background-color: rgba(255, 255, 255, 0.05);
+    border-left: 4px solid var(--primary-blue);
+}
+
+.sidebar-link i {
+    margin-right: 0.75rem;
+    width: 20px;
+}
+
+/* Dashboard Cards */
+.stat-card {
+    background: var(--white);
+    border-radius: 0.75rem;
+    padding: 1.5rem;
+    border: 1px solid var(--border-color);
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+.stat-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 0.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 1rem;
+    font-size: 1.5rem;
+}
+
+.bg-primary-light { background-color: #E0E7FF; color: var(--primary-blue); }
+.bg-success-light { background-color: #D1FAE5; color: var(--success-green); }
+.bg-warning-light { background-color: #FEF3C7; color: var(--warning-amber); }
+.bg-danger-light { background-color: #FEE2E2; color: var(--danger-red); }
+
+/* Tables */
+.premium-table {
+    background: var(--white);
+    border-radius: 0.75rem;
+    overflow: hidden;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.premium-table thead th {
+    background-color: #F1F5F9;
+    color: #475569;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.75rem;
+    letter-spacing: 0.05em;
+    padding: 1rem;
+    border-bottom: none;
+}
+
+.premium-table tbody td {
+    padding: 1rem;
+    vertical-align: middle;
+    border-top: 1px solid #F1F5F9;
+}
+
+/* Badges */
+.badge-active { background-color: #D1FAE5; color: #065F46; }
+.badge-expired { background-color: #FEE2E2; color: #991B1B; }
+.badge-pending { background-color: #FEF3C7; color: #92400E; }
+
+/* Forms */
+.form-control:focus {
+    border-color: var(--primary-blue);
+    box-shadow: 0 0 0 0.25rem rgba(29, 78, 216, 0.1);
+}
+
+/* Responsive Design */
+@media (max-width: 991.98px) {
+    #sidebar {
+        margin-left: calc(-1 * var(--sidebar-width));
+    }
+    
+    #content {
+        width: 100%;
+        margin-left: 0;
+        padding: 1rem;
+    }
+    
+    #sidebar.active {
+        margin-left: 0;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .auth-card {
+        padding: 1.5rem;
+    }
+    
+    .stat-card {
+        padding: 1rem;
+    }
+    
+    h3 {
+        font-size: 1.5rem;
+    }
+}

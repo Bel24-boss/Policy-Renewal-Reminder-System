@@ -1,0 +1,5 @@
+# Disable directory browsing
+Options -Indexes
+
+# Ensure index.php is loaded first
+DirectoryIndex index.php
