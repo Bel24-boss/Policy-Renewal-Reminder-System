@@ -78,8 +78,8 @@ The system is built with a focus on security, scalability, and Role-Based Access
 - **Currency:** All financial figures are assumed to be in USD ($) unless otherwise specified.
 
 ## 10. AI Usage Disclosure
-- **AI Assistance:** This project was developed with the assistance of **Antigravity (by Google DeepMind)**. 
-- **Collaboration:** AI was used to accelerate the development of boilerplate structure, design aesthetics, and architectural consistency, while human oversight ensured business logic alignment and assessment compliance.
+
+This project was developed primarily through my own analysis, design, implementation, testing, and decision-making processes. Artificial Intelligence tools, including **Claude Opus 4**, were utilized as development assistants to support code suggestions, documentation refinement, debugging guidance, and productivity enhancement. All system requirements, business logic, architectural decisions, feature implementations, testing procedures, and final project outcomes were planned, reviewed, customized, and validated by me to ensure compliance with assessment requirements and project objectives.
 
 ## 11. Future Improvements
 - Email/SMS notifications for upcoming renewals.
