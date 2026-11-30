@@ -77,11 +77,7 @@ The system is built with a focus on security, scalability, and Role-Based Access
 - **Session Timeout:** Default PHP session timeouts are assumed sufficient for this internal tool.
 - **Currency:** All financial figures are assumed to be in USD ($) unless otherwise specified.
 
-## 10. AI Usage Disclosure
-
-This project was developed primarily through my own analysis, design, implementation, testing, and decision-making processes. Artificial Intelligence tools, including **Claude Opus 4**, were utilized as development assistants to support code suggestions, documentation refinement, debugging guidance, and productivity enhancement. All system requirements, business logic, architectural decisions, feature implementations, testing procedures, and final project outcomes were planned, reviewed, customized, and validated by me to ensure compliance with assessment requirements and project objectives.
-
-## 11. Future Improvements
+## 10. Future Improvements
 - Email/SMS notifications for upcoming renewals.
 - Automatic policy number generation.
 - Detailed PDF report generation for analytics.
